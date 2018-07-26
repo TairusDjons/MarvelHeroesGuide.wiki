@@ -2,12 +2,6 @@
 
 ## This app give you access for basic information about all heroes in Marvel Universe.
 
-# Main screen
-
-## On main scren you can select hero from collection list and proceed to Description screen or press Search button, if you want to find specific one.
-
-![](https://psv4.userapi.com/c848028/u114169807/docs/d6/2d77a27d9121/Main.png?extra=UCtGvPFbdJFbq37Q0XBfABk65vHyqE8bY6fwY8mP9yhZ2wLsrkrhQEA-O-CbSYEGcHJELw0zNHoHntWSJHKgaLIcwpy_WwpdSIO4lBeZgMQfpiKBy4Gr9KVUU8ocxgC0kurEDa1BuPlpAzc)
-
 # Description screen
 
 ## Here you can read basic description and get list of connected heroes by events which happaned with selected hero. If this information is not enough, you can press Wiki button right below, which redirect you to Wiki page about this hero.
